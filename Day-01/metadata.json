@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-04-01",
+  "topic": "File Systems vs. DBMS, Three-Schema Architecture & Data Independence",
+  "commit_messages": [
+    "docs: add Day-01 theory overview on file systems vs DBMS",
+    "feat: add file systems vs DBMS SQL schema and sample data",
+    "feat: add Python sqlite3 demo for file systems vs DBMS",
+    "docs: add notation, ER sketch and exercises for file systems vs DBMS",
+    "chore: add Day-01 metadata and polish notes"
+  ]
+}

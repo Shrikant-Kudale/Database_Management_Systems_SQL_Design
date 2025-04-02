@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-04-02",
+  "topic": "Entity-Relationship (ER) Modeling — Entities, Attributes & Relationships",
+  "commit_messages": [
+    "docs: add Day-02 theory overview on ER modeling basics",
+    "feat: add ER modeling basics SQL schema and sample data",
+    "feat: add Python sqlite3 demo for ER modeling basics",
+    "docs: add notation, ER sketch and exercises for ER modeling basics",
+    "chore: add Day-02 metadata and polish notes"
+  ]
+}

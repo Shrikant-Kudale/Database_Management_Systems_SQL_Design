@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-04-03",
+  "topic": "Extended ER Features — Weak Entities, Generalization & Specialization",
+  "commit_messages": [
+    "docs: add Day-03 theory overview on extended ER features",
+    "feat: add extended ER features SQL schema and sample data",
+    "feat: add Python sqlite3 demo for extended ER features",
+    "docs: add notation, ER sketch and exercises for extended ER features",
+    "chore: add Day-03 metadata and polish notes"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-04-04",
+  "topic": "Converting ER Diagrams into Relational Database Schemas",
+  "commit_messages": [
+    "docs: add Day-04 theory overview on ER to relational mapping",
+    "feat: add ER to relational mapping SQL schema and sample data",
+    "feat: add Python sqlite3 demo for ER to relational mapping",
+    "docs: add notation, ER sketch and exercises for ER to relational mapping",
+    "chore: add Day-04 metadata and polish notes"
+  ]
+}

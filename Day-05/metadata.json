@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-04-05",
+  "topic": "Keys in RDBMS — Super, Candidate, Primary, Alternate & Foreign Keys",
+  "commit_messages": [
+    "docs: add Day-05 theory overview on keys in RDBMS",
+    "feat: add keys in RDBMS SQL schema and sample data",
+    "feat: add Python sqlite3 demo for keys in RDBMS",
+    "docs: add notation, ER sketch and exercises for keys in RDBMS",
+    "chore: add Day-05 metadata and polish notes"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-04-06",
+  "topic": "Relational Algebra — Selection ($\\sigma$), Projection ($\\pi$) & Set Operations",
+  "commit_messages": [
+    "docs: add Day-06 theory overview on relational algebra selection projection set ops",
+    "feat: add relational algebra selection projection set ops SQL schema and sample data",
+    "feat: add Python sqlite3 demo for relational algebra selection projection set ops",
+    "docs: add notation, ER sketch and exercises for relational algebra selection projection set ops",
+    "chore: add Day-06 metadata and polish notes"
+  ]
+}

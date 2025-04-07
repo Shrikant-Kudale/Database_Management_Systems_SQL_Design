@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-04-07",
+  "topic": "Relational Algebra — Joins ($\\bowtie$), Division ($\\div$) & Rename ($\\rho$)",
+  "commit_messages": [
+    "docs: add Day-07 theory overview on joins division rename",
+    "feat: add joins division rename SQL schema and sample data",
+    "feat: add Python sqlite3 demo for joins division rename",
+    "docs: add notation, ER sketch and exercises for joins division rename",
+    "chore: add Day-07 metadata and polish notes"
+  ]
+}

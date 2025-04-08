@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-04-08",
+  "topic": "SQL DDL Commands — CREATE, ALTER, DROP & Integrity Constraints",
+  "commit_messages": [
+    "docs: add Day-08 theory overview on SQL DDL and constraints",
+    "feat: add SQL DDL and constraints SQL schema and sample data",
+    "feat: add Python sqlite3 demo for SQL DDL and constraints",
+    "docs: add notation, ER sketch and exercises for SQL DDL and constraints",
+    "chore: add Day-08 metadata and polish notes"
+  ]
+}

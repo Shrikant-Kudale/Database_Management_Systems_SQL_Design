@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-04-09",
+  "topic": "SQL DML & DQL Basics — INSERT, UPDATE, DELETE, SELECT & WHERE",
+  "commit_messages": [
+    "docs: add Day-09 theory overview on SQL DML and DQL basics",
+    "feat: add SQL DML and DQL basics SQL schema and sample data",
+    "feat: add Python sqlite3 demo for SQL DML and DQL basics",
+    "docs: add notation, ER sketch and exercises for SQL DML and DQL basics",
+    "chore: add Day-09 metadata and polish notes"
+  ]
+}

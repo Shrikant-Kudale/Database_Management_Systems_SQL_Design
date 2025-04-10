@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-04-10",
+  "topic": "SQL Aggregate Functions, GROUP BY & HAVING Clauses",
+  "commit_messages": [
+    "docs: add Day-10 theory overview on aggregates GROUP BY HAVING",
+    "feat: add aggregates GROUP BY HAVING SQL schema and sample data",
+    "feat: add Python sqlite3 demo for aggregates GROUP BY HAVING",
+    "docs: add notation, ER sketch and exercises for aggregates GROUP BY HAVING",
+    "chore: add Day-10 metadata and polish notes"
+  ]
+}

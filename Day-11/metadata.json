@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-04-11",
+  "topic": "SQL Joins — INNER, LEFT, RIGHT, FULL OUTER & SELF JOIN",
+  "commit_messages": [
+    "docs: add Day-11 theory overview on SQL joins",
+    "feat: add SQL joins SQL schema and sample data",
+    "feat: add Python sqlite3 demo for SQL joins",
+    "docs: add notation, ER sketch and exercises for SQL joins",
+    "chore: add Day-11 metadata and polish notes"
+  ]
+}

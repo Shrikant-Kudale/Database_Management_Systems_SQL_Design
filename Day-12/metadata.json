@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-04-12",
+  "topic": "Subqueries — Single-Row, Multi-Row (IN, EXISTS, ANY, ALL) & Correlated",
+  "commit_messages": [
+    "docs: add Day-12 theory overview on subqueries",
+    "feat: add subqueries SQL schema and sample data",
+    "feat: add Python sqlite3 demo for subqueries",
+    "docs: add notation, ER sketch and exercises for subqueries",
+    "chore: add Day-12 metadata and polish notes"
+  ]
+}

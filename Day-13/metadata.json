@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-04-13",
+  "topic": "SQL Views, Virtual Tables & Updatable View Rules",
+  "commit_messages": [
+    "docs: add Day-13 theory overview on SQL views",
+    "feat: add SQL views SQL schema and sample data",
+    "feat: add Python sqlite3 demo for SQL views",
+    "docs: add notation, ER sketch and exercises for SQL views",
+    "chore: add Day-13 metadata and polish notes"
+  ]
+}

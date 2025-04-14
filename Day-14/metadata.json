@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-04-14",
+  "topic": "Functional Dependencies & Armstrong's Axioms (Attribute Closure $X^+$)",
+  "commit_messages": [
+    "docs: add Day-14 theory overview on functional dependencies and closure",
+    "feat: add functional dependencies and closure SQL schema and sample data",
+    "feat: add Python sqlite3 demo for functional dependencies and closure",
+    "docs: add notation, ER sketch and exercises for functional dependencies and closure",
+    "chore: add Day-14 metadata and polish notes"
+  ]
+}

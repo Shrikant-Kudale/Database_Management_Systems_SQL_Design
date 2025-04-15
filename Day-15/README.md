@@ -77,3 +77,5 @@ print(json.dumps([{"id": r[0], "name": r[1]} for r in rows]))   # json: serializ
 3. Write one query or Python helper that extends the demo.
 
 > Revision note 3: reviewed definitions and examples for Day-15.
+
+> Revision note 5: reviewed definitions and examples for Day-15.

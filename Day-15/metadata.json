@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-04-15",
+  "topic": "Update, Insertion & Deletion Anomalies and First Normal Form (1NF)",
+  "commit_messages": [
+    "docs: add Day-15 theory overview on anomalies and 1NF",
+    "feat: add anomalies and 1NF SQL schema and sample data",
+    "feat: add Python sqlite3 demo for anomalies and 1NF",
+    "docs: add notation, ER sketch and exercises for anomalies and 1NF",
+    "chore: add Day-15 metadata and polish notes"
+  ]
+}

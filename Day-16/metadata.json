@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-04-16",
+  "topic": "Partial Dependencies & Second Normal Form (2NF) Decomposition",
+  "commit_messages": [
+    "docs: add Day-16 theory overview on partial dependencies and 2NF",
+    "feat: add partial dependencies and 2NF SQL schema and sample data",
+    "feat: add Python sqlite3 demo for partial dependencies and 2NF",
+    "docs: add notation, ER sketch and exercises for partial dependencies and 2NF",
+    "chore: add Day-16 metadata and polish notes"
+  ]
+}

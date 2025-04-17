@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-04-17",
+  "topic": "Transitive Dependencies & Third Normal Form (3NF) Decomposition",
+  "commit_messages": [
+    "docs: add Day-17 theory overview on transitive dependencies and 3NF",
+    "feat: add transitive dependencies and 3NF SQL schema and sample data",
+    "feat: add Python sqlite3 demo for transitive dependencies and 3NF",
+    "docs: add notation, ER sketch and exercises for transitive dependencies and 3NF",
+    "chore: add Day-17 metadata and polish notes"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-04-18",
+  "topic": "Boyce-Codd Normal Form (BCNF) & Lossless-Join Property",
+  "commit_messages": [
+    "docs: add Day-18 theory overview on BCNF and lossless join",
+    "feat: add BCNF and lossless join SQL schema and sample data",
+    "feat: add Python sqlite3 demo for BCNF and lossless join",
+    "docs: add notation, ER sketch and exercises for BCNF and lossless join",
+    "chore: add Day-18 metadata and polish notes"
+  ]
+}

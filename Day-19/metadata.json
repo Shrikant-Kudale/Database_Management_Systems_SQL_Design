@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-04-19",
+  "topic": "Connecting Python to Relational Databases (sqlite3 & Parameterized Queries)",
+  "commit_messages": [
+    "docs: add Day-19 theory overview on Python sqlite3 and parameterized queries",
+    "feat: add Python sqlite3 and parameterized queries SQL schema and sample data",
+    "feat: add Python sqlite3 demo for Python sqlite3 and parameterized queries",
+    "docs: add notation, ER sketch and exercises for Python sqlite3 and parameterized queries",
+    "chore: add Day-19 metadata and polish notes"
+  ]
+}

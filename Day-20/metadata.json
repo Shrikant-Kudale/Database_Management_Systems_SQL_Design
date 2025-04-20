@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-04-20",
+  "topic": "File Organization, Heap/Sorted Files & Primary/Secondary Indexing",
+  "commit_messages": [
+    "docs: add Day-20 theory overview on file organization and indexing",
+    "feat: add file organization and indexing SQL schema and sample data",
+    "feat: add Python sqlite3 demo for file organization and indexing",
+    "docs: add notation, ER sketch and exercises for file organization and indexing",
+    "chore: add Day-20 metadata and polish notes"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-04-21",
+  "topic": "B-Tree & B+ Tree Indexing Internals and Fan-Out Height Calculations",
+  "commit_messages": [
+    "docs: add Day-21 theory overview on B-tree and B+ tree fan-out",
+    "feat: add B-tree and B+ tree fan-out SQL schema and sample data",
+    "feat: add Python sqlite3 demo for B-tree and B+ tree fan-out",
+    "docs: add notation, ER sketch and exercises for B-tree and B+ tree fan-out",
+    "chore: add Day-21 metadata and polish notes"
+  ]
+}

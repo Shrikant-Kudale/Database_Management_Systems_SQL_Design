@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-04-22",
+  "topic": "Query Execution Plans & Basic SQL Optimization (EXPLAIN QUERY PLAN)",
+  "commit_messages": [
+    "docs: add Day-22 theory overview on query plans and optimization",
+    "feat: add query plans and optimization SQL schema and sample data",
+    "feat: add Python sqlite3 demo for query plans and optimization",
+    "docs: add notation, ER sketch and exercises for query plans and optimization",
+    "chore: add Day-22 metadata and polish notes"
+  ]
+}

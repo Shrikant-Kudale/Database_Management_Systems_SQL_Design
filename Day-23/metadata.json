@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-04-23",
+  "topic": "Transaction Management & ACID Properties (Atomicity, Consistency, Isolation, Durability)",
+  "commit_messages": [
+    "docs: add Day-23 theory overview on transactions and ACID",
+    "feat: add transactions and ACID SQL schema and sample data",
+    "feat: add Python sqlite3 demo for transactions and ACID",
+    "docs: add notation, ER sketch and exercises for transactions and ACID",
+    "chore: add Day-23 metadata and polish notes"
+  ]
+}

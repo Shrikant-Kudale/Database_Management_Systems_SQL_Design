@@ -63,3 +63,5 @@ print(json.dumps([{"id": r[0], "name": r[1]} for r in rows]))   # json: serializ
 > Revision note 2: reviewed definitions and examples for Day-24.
 
 > Revision note 4: reviewed definitions and examples for Day-24.
+
+> Revision note 6: reviewed definitions and examples for Day-24.

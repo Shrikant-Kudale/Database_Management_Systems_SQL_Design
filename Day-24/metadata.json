@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-04-24",
+  "topic": "Transaction Schedules, Serializability & Precedence Graphs",
+  "commit_messages": [
+    "docs: add Day-24 theory overview on schedules and serializability",
+    "feat: add schedules and serializability SQL schema and sample data",
+    "feat: add Python sqlite3 demo for schedules and serializability",
+    "docs: add notation, ER sketch and exercises for schedules and serializability",
+    "chore: add Day-24 metadata and polish notes"
+  ]
+}

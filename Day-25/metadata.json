@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-04-25",
+  "topic": "Concurrency Anomalies — Dirty Read, Non-Repeatable Read & Phantom Read",
+  "commit_messages": [
+    "docs: add Day-25 theory overview on concurrency anomalies",
+    "feat: add concurrency anomalies SQL schema and sample data",
+    "feat: add Python sqlite3 demo for concurrency anomalies",
+    "docs: add notation, ER sketch and exercises for concurrency anomalies",
+    "chore: add Day-25 metadata and polish notes"
+  ]
+}

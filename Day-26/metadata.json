@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-04-26",
+  "topic": "Lock-Based Concurrency Control — Shared/Exclusive Locks & Two-Phase Locking (2PL)",
+  "commit_messages": [
+    "docs: add Day-26 theory overview on locking and 2PL",
+    "feat: add locking and 2PL SQL schema and sample data",
+    "feat: add Python sqlite3 demo for locking and 2PL",
+    "docs: add notation, ER sketch and exercises for locking and 2PL",
+    "chore: add Day-26 metadata and polish notes"
+  ]
+}

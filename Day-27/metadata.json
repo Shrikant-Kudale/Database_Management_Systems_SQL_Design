@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-04-27",
+  "topic": "Deadlock Handling in Databases — Wait-For Graphs, Wait-Die & Wound-Wait",
+  "commit_messages": [
+    "docs: add Day-27 theory overview on deadlock handling",
+    "feat: add deadlock handling SQL schema and sample data",
+    "feat: add Python sqlite3 demo for deadlock handling",
+    "docs: add notation, ER sketch and exercises for deadlock handling",
+    "chore: add Day-27 metadata and polish notes"
+  ]
+}

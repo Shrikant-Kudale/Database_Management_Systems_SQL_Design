@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-04-28",
+  "topic": "Database Recovery — Write-Ahead Logging (WAL), Checkpoints & Shadow Paging",
+  "commit_messages": [
+    "docs: add Day-28 theory overview on recovery WAL and checkpoints",
+    "feat: add recovery WAL and checkpoints SQL schema and sample data",
+    "feat: add Python sqlite3 demo for recovery WAL and checkpoints",
+    "docs: add notation, ER sketch and exercises for recovery WAL and checkpoints",
+    "chore: add Day-28 metadata and polish notes"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-04-29",
+  "topic": "Introduction to NoSQL Databases — Document, Key-Value & CAP Theorem",
+  "commit_messages": [
+    "docs: add Day-29 theory overview on NoSQL and CAP theorem",
+    "feat: add NoSQL and CAP theorem SQL schema and sample data",
+    "feat: add Python sqlite3 demo for NoSQL and CAP theorem",
+    "docs: add notation, ER sketch and exercises for NoSQL and CAP theorem",
+    "chore: add Day-29 metadata and polish notes"
+  ]
+}

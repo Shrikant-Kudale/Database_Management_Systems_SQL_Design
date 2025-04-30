@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-04-30",
+  "topic": "Capstone — University Course Registration Normalized DB & Python CLI",
+  "commit_messages": [
+    "docs: add Day-30 theory overview on capstone course registration",
+    "feat: add capstone course registration SQL schema and sample data",
+    "feat: add Python sqlite3 demo for capstone course registration",
+    "docs: add notation, ER sketch and exercises for capstone course registration",
+    "chore: add Day-30 metadata and polish notes"
+  ]
+}
